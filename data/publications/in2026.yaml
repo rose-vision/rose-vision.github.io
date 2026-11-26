@@ -80,3 +80,8 @@
   authors: Yuchu Jiang, Jian Zhao, Yuchen Yuan, Tianle Zhang, Yao Huang, et al
   publication: Science China Information Sciences
   ccf_rank: A
+
+- title: "对抗混合提示微调的视觉语言模型鲁棒性增强"
+  authors: 赵世纪, 朱淇惠, 熊书坤, 阮受炜, 袁茂洵, 张杰, 韦星星*
+  publication: 电子学报
+  ccf_rank: A
