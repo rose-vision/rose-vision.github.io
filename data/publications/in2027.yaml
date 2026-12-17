@@ -1,3 +1,13 @@
+- title: "Learning to Align Where Risk Emerges for LLM Agents"
+  authors: Shukun Xiong, Yao Huang, Xingxing Wei* 
+  publication: International Conference on Learning Representations (ICLR2027)
+  ccf_rank: A
+
+- title: "SaTPO: Text-to-Image Safety Alignment via Transition Preference Optimization"
+  authors: Ziyi Fang, Jingzhi Li, Xiaojun Jia, Xingxing Wei, Wenqi Ren, Haijun Zhang 
+  publication: International Conference on Learning Representations (ICLR2027)
+  ccf_rank: A
+
 - title: "Breaking Self-Attention Failure: Rethinking Query Initialization for Infrared Small Target Detection"
   authors: Yuteng Liu, Duanni Meng, Yimian Dai, Maoxun Yuan, Xingxing Wei*, Bo Li 
   publication: AAAI Conference on Artificial Intelligence (AAAI2027)
